@@ -1,10 +1,11 @@
-This is some text
+First line from the feature branch
 
 This is the text to integrate the second new feature
 
 here is some text
 Add some new text here
 This is the text to integrate the second feature with extra text
+
 
 Here is some more text
 
