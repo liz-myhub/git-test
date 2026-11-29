@@ -1,0 +1,4 @@
+This is some text
+
+This is the text to integrate the second new feature
+Here is some more text
